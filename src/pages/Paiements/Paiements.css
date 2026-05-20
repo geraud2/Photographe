@@ -1,0 +1,655 @@
+/* src/pages/Paiements/Paiements.css */
+
+.page-paiements {
+  max-width: 800px;
+  margin: 0 auto;
+  padding-bottom: 30px;
+}
+
+/* Header */
+.page-header-paiements {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  padding: 24px 20px;
+  margin-bottom: 20px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.page-header-paiements h1 {
+  color: white;
+  font-size: 24px;
+  margin: 0 0 4px 0;
+}
+
+.page-subtitle-paiements {
+  color: #94a3b8;
+  font-size: 14px;
+  margin: 0;
+}
+
+.btn-upload-facture {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  padding: 10px 16px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-upload-facture:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+/* Statistiques */
+.paiements-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 0 20px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  background: white;
+  padding: 16px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  position: relative;
+}
+
+.stat-card--total {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+}
+
+.stat-card--pending {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: white;
+}
+
+.stat-card--average {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: white;
+}
+
+.stat-icon {
+  width: 44px;
+  height: 44px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-content {
+  flex: 1;
+}
+
+.stat-value {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.stat-label {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.stat-trend {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  background: rgba(255,255,255,0.2);
+  padding: 4px 8px;
+  border-radius: 20px;
+}
+
+/* Filtres */
+.filters-section-paiements {
+  padding: 0 20px;
+  margin-bottom: 24px;
+}
+
+.filters-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  padding: 8px 16px;
+  border-radius: 30px;
+  border: 1px solid #e2e8f0;
+}
+
+.filter-select {
+  border: none;
+  background: none;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+}
+
+.btn-stats {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: #f1f5f9;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Statistiques détaillées */
+.stats-detail {
+  padding: 0 20px;
+  margin-bottom: 24px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.stats-card {
+  background: white;
+  padding: 16px;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.stats-card h4 {
+  font-size: 14px;
+  margin: 0 0 12px 0;
+  color: #64748b;
+}
+
+.stats-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.stats-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  padding: 6px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.stats-item strong {
+  color: #1e293b;
+}
+
+/* Liste paiements */
+.paiements-section {
+  padding: 0 20px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.section-label-paiements {
+  font-size: 14px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.section-count {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.paiements-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.paiement-item {
+  background: white;
+  border-radius: 20px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.paiement-item:hover {
+  transform: translateX(4px);
+}
+
+.paiement-status-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.status--paye {
+  background: #d1fae5;
+}
+
+.status--attente {
+  background: #fed7aa;
+}
+
+.paiement-body {
+  flex: 1;
+}
+
+.paiement-mission {
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.paiement-meta {
+  font-size: 12px;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.badge-type {
+  background: #f1f5f9;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 10px;
+  color: #64748b;
+}
+
+.paiement-right {
+  text-align: right;
+}
+
+.paiement-montant {
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.montant--paye {
+  color: #10b981;
+}
+
+.montant--attente {
+  color: #f59e0b;
+}
+
+.paiement-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.btn-facture, .btn-download {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 8px;
+  transition: all 0.2s;
+  color: #94a3b8;
+}
+
+.btn-facture:hover, .btn-download:hover {
+  background: #f1f5f9;
+  color: #3b82f6;
+}
+
+/* Modal Facture */
+.modal-overlay-paiements {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-facture {
+  background: white;
+  border-radius: 32px;
+  max-width: 700px;
+  width: 90%;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.facture-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.facture-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.facture-title h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.facture-content {
+  padding: 20px;
+}
+
+.facture-entreprise {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.entreprise-info h3 {
+  margin: 0 0 8px 0;
+}
+
+.entreprise-info p {
+  margin: 4px 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.badge-facture {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge-facture.payee {
+  background: #d1fae5;
+  color: #059669;
+}
+
+.badge-facture.en_attente {
+  background: #fed7aa;
+  color: #d97706;
+}
+
+.facture-client {
+  margin-bottom: 24px;
+}
+
+.facture-client h4 {
+  font-size: 14px;
+  margin: 0 0 8px 0;
+  color: #64748b;
+}
+
+.facture-details {
+  background: #f8fafc;
+  padding: 16px;
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  font-size: 14px;
+}
+
+.facture-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 24px;
+}
+
+.facture-table th,
+.facture-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.facture-table th {
+  background: #f8fafc;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.facture-table tfoot td {
+  border-top: 2px solid #e2e8f0;
+  font-weight: 600;
+}
+
+.total-ttc {
+  font-size: 18px;
+  color: #10b981;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.facture-notes {
+  background: #fef3c7;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+}
+
+.facture-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.btn-imprimer, .btn-telecharger {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.btn-imprimer {
+  background: #f1f5f9;
+  border: none;
+}
+
+.btn-telecharger {
+  background: #3b82f6;
+  border: none;
+  color: white;
+}
+
+.btn-telecharger:hover {
+  background: #2563eb;
+}
+
+/* Modal Upload */
+.modal-upload {
+  background: white;
+  border-radius: 32px;
+  max-width: 450px;
+  width: 90%;
+}
+
+.modal-header-upload {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.modal-header-upload h3 {
+  margin: 0;
+}
+
+.modal-body-upload {
+  padding: 20px;
+}
+
+.upload-area-paiements {
+  border: 2px dashed #cbd5e1;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.upload-label-paiements {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  color: #64748b;
+}
+
+.selected-file {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f1f5f9;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.remove-file {
+  margin-left: auto;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #ef4444;
+}
+
+.upload-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-cancel-upload {
+  flex: 1;
+  padding: 12px;
+  background: #f1f5f9;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.btn-confirm-upload {
+  flex: 1;
+  padding: 12px;
+  background: #10b981;
+  border: none;
+  border-radius: 14px;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-confirm-upload:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #94a3b8;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .paiements-stats {
+    grid-template-columns: 1fr;
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .filters-row {
+    flex-direction: column;
+  }
+  
+  .facture-table th,
+  .facture-table td {
+    font-size: 12px;
+    padding: 8px;
+  }
+}
+
+/* Print styles */
+@media print {
+  .modal-overlay-paiements {
+    position: static;
+    background: none;
+    backdrop-filter: none;
+  }
+  
+  .modal-facture {
+    box-shadow: none;
+    padding: 0;
+  }
+  
+  .facture-actions,
+  .modal-close {
+    display: none;
+  }
+}
